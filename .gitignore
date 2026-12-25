@@ -1,0 +1,9 @@
+bin/
+obj/
+dist/
+dist-*/
+artifacts/
+.vs/
+*.user
+TestResults/
+*.tmp

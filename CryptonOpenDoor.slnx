@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Crypton.OpenDoor.Core/Crypton.OpenDoor.Core.csproj" />
+    <Project Path="src/CryptonOpenDoor/CryptonOpenDoor.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Crypton.OpenDoor.Tests/Crypton.OpenDoor.Tests.csproj" />
+  </Folder>
+</Solution>

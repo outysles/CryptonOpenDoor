@@ -1,0 +1,5 @@
+{
+  "ad": "CryptonOpenDoor",
+  "surum": "1.0.0",
+  "notlar": "- Bu bilgisayarda ağdan bağlantı bekleyen programları ve açık kapıları gösterir.\n- Her kapı için Windows güvenlik duvarının izin verip vermediğini ve bunu sağlayan kuralı yazar; emin olmadığına Belirsiz der.\n- Salt okunur: paket göndermez, kural değiştirmez. Örnek veriyle denemek için: CryptonOpenDoor.exe --demo"
+}
